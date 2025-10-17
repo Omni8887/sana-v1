@@ -1,0 +1,674 @@
+/* ============================================
+   National Health Clinic - Responsive Styles
+   ============================================ */
+
+/* ============================================
+   TABLET - 768px to 1024px
+   ============================================ */
+
+   @media (max-width: 1024px) {
+    
+    /* Typography */
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.75rem;
+    }
+    
+    /* Programs Grid - 2 columns on tablet */
+    .programs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Team Features - 2 columns */
+    .team-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Process Steps - 2 columns */
+    .process-steps {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    
+    .step::after {
+        display: none;
+    }
+    
+    /* Footer Grid - 2 columns */
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ============================================
+   MOBILE - Up to 767px
+   ============================================ */
+
+@media (max-width: 767px) {
+    
+    /* Root Variables - Adjust spacing for mobile */
+    :root {
+        --section-padding: 60px 0;
+        --container-padding: 0 1.25rem;
+    }
+    
+    /* Container */
+    .container {
+        padding: var(--container-padding);
+    }
+    
+    section {
+        padding: var(--section-padding);
+    }
+    
+    /* ============================================
+       Navigation
+       ============================================ */
+    
+    .nav-container {
+        padding: 0 1.25rem;
+    }
+    
+    .logo {
+        height: 50px;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: var(--white);
+        flex-direction: column;
+        padding: 5rem 2rem 2rem;
+        box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease;
+        align-items: flex-start;
+        gap: 1.5rem;
+        overflow-y: auto;
+    }
+    
+    .nav-links.active {
+        right: 0;
+    }
+    
+    /* Mobilné menu - čierny text bez tieňov */
+    .nav-links.active a {
+        color: var(--text-dark) !important;
+        text-shadow: none !important;
+    }
+    
+    .nav-links a {
+        font-size: 1.125rem;
+        width: 100%;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--light-blue);
+    }
+    
+    .nav-links a {
+        font-size: 1.125rem;
+        width: 100%;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--light-blue);
+    }
+    
+    .nav-toggle {
+        display: flex;
+        z-index: 1001;
+    }
+    
+    .nav-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+    
+    .nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .nav-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+    
+    /* ============================================
+       Hero Section
+       ============================================ */
+    
+    .hero {
+        min-height: 100vh;
+        background-attachment: scroll;
+    }
+    
+    .hero-content {
+        padding: 1.25rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .hero-cta .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .hero-scroll {
+        display: none;
+    }
+    
+    /* ============================================
+       Statistics Section
+       ============================================ */
+    
+    .stats {
+        padding: 3rem 0;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .stat-item {
+        padding: 1.5rem;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.9375rem;
+    }
+    
+    /* ============================================
+       About & Method Sections
+       ============================================ */
+    
+    .about-grid,
+    .method-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .about-image,
+    .method-image {
+        order: -1;
+    }
+    
+    .about-image img,
+    .method-image img {
+        height: 300px;
+    }
+    
+    .method-benefits {
+        padding: 1.5rem;
+    }
+    
+    /* ============================================
+       Programs Section
+       ============================================ */
+    
+    .section-header {
+        margin-bottom: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .programs-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .program-card {
+        max-width: 450px;
+        margin: 0 auto;
+        width: 100%;
+    }
+    
+    .program-image {
+        height: 220px;
+    }
+    
+    .program-content {
+        padding: 1.5rem;
+    }
+    
+    .program-title {
+        font-size: 1.375rem;
+    }
+    
+    .programs-cta {
+        margin-top: 2rem;
+    }
+    
+    .btn-outline-large {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    /* ============================================
+       Environment Section
+       ============================================ */
+    
+    .environment {
+        padding: 5rem 0;
+    }
+    
+    .environment-content .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .environment-content p {
+        font-size: 1rem;
+    }
+    
+    /* ============================================
+       Team Section
+       ============================================ */
+    
+    .team-features {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .feature-item {
+        padding: 1.5rem;
+    }
+    
+    .feature-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.25rem;
+    }
+    
+    .feature-item h3 {
+        font-size: 1rem;
+    }
+    
+    .team-image {
+        margin: 2rem 0;
+    }
+    
+    .team-image img {
+        height: 300px;
+    }
+    
+    .team-motto {
+        font-size: 1.25rem;
+    }
+    
+    /* ============================================
+       Process Section
+       ============================================ */
+    
+    .process-steps {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .step::after {
+        display: none;
+    }
+    
+    .step-number {
+        width: 70px;
+        height: 70px;
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+    }
+    
+    .step-title {
+        font-size: 1.125rem;
+    }
+    
+    .step-description {
+        font-size: 0.875rem;
+    }
+    
+    /* ============================================
+       CTA Section
+       ============================================ */
+    
+    .cta {
+        padding: 5rem 0;
+    }
+    
+    .cta-title {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .cta-text {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+    
+    .btn-primary-large,
+    .btn-secondary-large {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    /* ============================================
+       Footer
+       ============================================ */
+    
+    .footer {
+        padding: 3rem 0 1.5rem;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .footer-logo {
+        height: 50px;
+        margin-bottom: 1rem;
+    }
+    
+    .footer-slogan {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .footer-links h4 {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .footer-bottom {
+        padding-top: 1.5rem;
+        font-size: 0.875rem;
+    }
+    
+    /* ============================================
+       Buttons - Mobile
+       ============================================ */
+    
+    .btn {
+        padding: 0.875rem 2rem;
+        font-size: 0.9375rem;
+    }
+    
+    .btn-outline {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* ============================================
+   EXTRA SMALL MOBILE - Up to 480px
+   ============================================ */
+
+@media (max-width: 480px) {
+    
+    /* Hero */
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9375rem;
+    }
+    
+    /* Section Titles */
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .section-subtitle {
+        font-size: 0.9375rem;
+    }
+    
+    /* Stats */
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-label {
+        font-size: 0.875rem;
+    }
+    
+    /* Program Cards */
+    .program-image {
+        height: 200px;
+    }
+    
+    .program-content {
+        padding: 1.25rem;
+    }
+    
+    .program-title {
+        font-size: 1.25rem;
+    }
+    
+    .program-subtitle {
+        font-size: 0.875rem;
+    }
+    
+    .program-features li {
+        font-size: 0.875rem;
+    }
+    
+    /* CTA */
+    .cta-title {
+        font-size: 1.5rem;
+    }
+    
+    .cta-text {
+        font-size: 0.9375rem;
+    }
+    
+    /* Images */
+    .about-image img,
+    .method-image img,
+    .team-image img {
+        height: 250px;
+    }
+    
+    /* Footer */
+    .footer-slogan {
+        font-size: 0.9375rem;
+    }
+    
+    .footer-contact p {
+        font-size: 0.875rem;
+    }
+}
+
+/* ============================================
+   LANDSCAPE MOBILE - Height less than 600px
+   ============================================ */
+
+@media (max-height: 600px) and (orientation: landscape) {
+    
+    .hero {
+        min-height: 600px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-scroll {
+        display: none;
+    }
+}
+
+/* ============================================
+   HIGH RESOLUTION DISPLAYS - 1440px+
+   ============================================ */
+
+@media (min-width: 1440px) {
+    
+    .container {
+        max-width: 1500px;
+    }
+    
+    .nav-container {
+        max-width: 1500px;
+    }
+    
+    .hero-title {
+        font-size: 4rem;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    
+    .nav,
+    .hero-cta,
+    .cta-buttons,
+    .btn,
+    .nav-toggle,
+    .hero-scroll {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .hero {
+        height: auto;
+        background: white;
+        color: black;
+        padding: 2rem 0;
+    }
+    
+    .hero-overlay {
+        display: none;
+    }
+    
+    section {
+        page-break-inside: avoid;
+        padding: 1rem 0;
+    }
+}
+/* ============================================
+   DROPDOWN MENU - MOBILE RESPONSIVE
+   Pridať do responsive.css v sekcii @media (max-width: 767px)
+   ============================================ */
+
+   @media (max-width: 767px) {
+    
+    /* Dropdown na mobile */
+    .nav-item.dropdown {
+        position: relative;
+    }
+    
+    .dropdown-arrow {
+        margin-left: auto;
+    }
+    
+    .nav-link {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        box-shadow: none;
+        background: var(--light-blue);
+        margin: 0;
+        padding: 0;
+        border-radius: 8px;
+        margin-top: 0.5rem;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+    
+    .dropdown.active .dropdown-menu {
+        max-height: 800px;
+        padding: 0.5rem 0;
+    }
+    
+    .dropdown-menu a {
+        padding: 0.625rem 1.25rem;
+        font-size: 0.875rem;
+        border-bottom: none;
+    }
+    
+    .dropdown-menu a:hover {
+        background: rgba(91, 143, 163, 0.1);
+        padding-left: 1.5rem;
+    }
+    
+    .dropdown-divider {
+        margin: 0.25rem 0.75rem;
+        background: rgba(91, 143, 163, 0.2);
+    }
+    
+    /* Procedúry dropdown na mobile */
+    .nav-item:last-child .dropdown-menu {
+        min-width: auto;
+        right: auto;
+        left: 0;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1024px) and (min-width: 768px) {
+    
+    .dropdown-menu {
+        min-width: 220px;
+    }
+    
+    .dropdown-menu a {
+        font-size: 0.875rem;
+        padding: 0.625rem 1.25rem;
+    }
+}
